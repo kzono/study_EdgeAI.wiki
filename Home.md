@@ -61,3 +61,14 @@ AIモデルを作成できるらしい。
 
 
 一方、FPGAでは
+
+# モデル軽量化
+- [深層学習モデル軽量化技術まとめ](https://qiita.com/Nurkic/items/a382fc84a34fd0ae9400)
+
+## 枝刈り
+
+## 量子化
+- [2. Distillationの基本概念](https://elcamy.com/blog/distillation)
+- [Deep Learningにおける知識の蒸留](https://codecrafthouse.jp/p/2018/01/knowledge-distillation/)]
+
+## 蒸留

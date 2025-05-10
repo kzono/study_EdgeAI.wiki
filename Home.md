@@ -18,3 +18,18 @@ Welcome to the study_EdgeAI wiki!
 - 汎用マイコン
 - NPU付マイコン
 - FPGA
+
+# デバイスベンダーの動き
+
+マイコンベンダーでは、
+
+## STMicroElectronics
+- [マイコンAIで組込みアプリケーションのパラダイム･シフト](https://youtu.be/Nn4Yz6jNHwU?si=NQs_4xI0WGFaHnNE)
+### STM32CubeAI
+TensorFlow や Keras など Python で書かれたモデルをC/C++に変換してくれるツール。
+- STM32CubeAI
+## Runesas
+
+## Microchip Technology
+
+一方、FPGAでは

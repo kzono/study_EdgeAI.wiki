@@ -39,13 +39,15 @@ STMicroさんは、「ファンの目詰まりを検出する」というデモ�
 
 
 ### STM32CubeAI
+TensorFlow や Keras など Python で書かれたモデルをC/C++に変換してくれるツール。
 - [STM32Cube.AI](https://stm32ai.st.com/ja/stm32-cube-ai/)
 
 ### STEDGEAI-DC
-TensorFlow や Keras など Python で書かれたモデルをC/C++に変換してくれるツール。
+TensorFlow や Keras など Python で書かれたモデルをC/C++に変換してくれるクラウド上のサービス。
 - [ST Edge AI Developer Cloud](https://www.st.com/ja/development-tools/stedgeai-dc.html)
 
 ### NanoEdgeAI
+AIモデルを作成できるらしい。
 - [NanoEdgeAI](https://wiki.st.com/stm32mcu/wiki/Category:NanoEdgeAI)
 
 

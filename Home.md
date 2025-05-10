@@ -25,6 +25,10 @@ Welcome to the study_EdgeAI wiki!
 
 ## STMicroElectronics
 - [マイコンAIで組込みアプリケーションのパラダイム･シフト](https://youtu.be/Nn4Yz6jNHwU?si=NQs_4xI0WGFaHnNE)
+- [STM32マイコン体験実習（組込みAI編） – AI解説](https://youtu.be/P3-JfQdkyDY?si=udW_d8h7PU6bKhkt)
+- [NanoEdge AIデモンストレーション: STM32マイコン上のtinyML予知保全](https://youtu.be/I99yAadawAU?si=YeOlq0G-Bk06OJJi)
+- [STM32Cube.AI : STM32マイコン向けにAIモデルを最適化](https://youtu.be/M6lX479_qAU?si=Bt47JQ5oqwkq2As5)
+
 ### STM32CubeAI
 TensorFlow や Keras など Python で書かれたモデルをC/C++に変換してくれるツール。
 - STM32CubeAI

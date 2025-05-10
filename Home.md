@@ -57,5 +57,7 @@ AIモデルを作成できるらしい。
 - [Reality AI Tools](https://www.renesas.com/ja/software-tool/reality-ai-tools)
 
 ## Microchip Technology
+- [Edge AI](https://www.microchip.com/en-us/solutions/technologies/machine-learning)
+
 
 一方、FPGAでは

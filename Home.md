@@ -11,7 +11,7 @@ Welcome to the study_EdgeAI wiki!
 
 # 参考資料
 - [TinyMLの技術動向](https://speakerdeck.com/kyotomon/tinymlnoji-shu-dong-xiang)
-- [エッジAI？TinyML？Reality AIを通じて学んでみる](https://www.aps-web.jp/academy/mcu-ai/104928/)
+
 
 # エッジ側デバイス
 エッジ側デバイスにも選択肢がある。DeepLearning は積和演算の塊なので、浮動小数点の積和演算器の数が重要になる。消費電力や処理速度で差が出てくるはず。
@@ -34,10 +34,25 @@ STMicroさんは、「ファンの目詰まりを検出する」というデモ�
 - [NanoEdge AIデモンストレーション: X-NUCLEO-IHM07M1ボード上でのフィルタ目詰まりの検出](https://youtu.be/67EPGQu9rdM?si=fhqywXcIMCg8jiky)
 
 
+
+
+
+
 ### STM32CubeAI
+- [STM32Cube.AI](https://stm32ai.st.com/ja/stm32-cube-ai/)
+
+### STEDGEAI-DC
 TensorFlow や Keras など Python で書かれたモデルをC/C++に変換してくれるツール。
-- STM32CubeAI
+- [ST Edge AI Developer Cloud](https://www.st.com/ja/development-tools/stedgeai-dc.html)
+
+### NanoEdgeAI
+- [NanoEdgeAI](https://wiki.st.com/stm32mcu/wiki/Category:NanoEdgeAI)
+
+
 ## Runesas
+- [エッジAI？TinyML？Reality AIを通じて学んでみる](https://www.aps-web.jp/academy/mcu-ai/104928/)
+- [人工知能（AI）](https://www.renesas.com/ja/key-technologies/artificial-intelligence)
+- [Reality AI Tools](https://www.renesas.com/ja/software-tool/reality-ai-tools)
 
 ## Microchip Technology
 

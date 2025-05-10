@@ -12,3 +12,9 @@ Welcome to the study_EdgeAI wiki!
 # 参考資料
 - [TinyMLの技術動向](https://speakerdeck.com/kyotomon/tinymlnoji-shu-dong-xiang)
 - [エッジAI？TinyML？Reality AIを通じて学んでみる](https://www.aps-web.jp/academy/mcu-ai/104928/)
+
+# エッジ側デバイス
+エッジ側デバイスにも選択肢がある。DeepLearning は積和演算の塊なので、浮動小数点の積和演算器の数が重要になる。消費電力や処理速度で差が出てくるはず。
+- 汎用マイコン
+- NPU付マイコン
+- FPGA

@@ -11,5 +11,4 @@ Welcome to the study_EdgeAI wiki!
 
 # 参考資料
 - [TinyMLの技術動向](https://speakerdeck.com/kyotomon/tinymlnoji-shu-dong-xiang)
-- [エッジAI？TinyML？Reality AIを通じて学んでみる
- 投稿日 2024年1月12日 [菅井 賢](https://www.aps-web.jp/author/sugaiinscape-jp/) 0](https://www.aps-web.jp/academy/mcu-ai/104928/)
+- [エッジAI？TinyML？Reality AIを通じて学んでみる](https://www.aps-web.jp/academy/mcu-ai/104928/)
